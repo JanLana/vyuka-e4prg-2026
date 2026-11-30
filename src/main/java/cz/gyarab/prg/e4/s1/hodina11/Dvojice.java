@@ -37,7 +37,7 @@ public class Dvojice<A,B> {
         Dvojice<String, Integer> dvojiceRetezecACislo = new Dvojice<String, Integer>("ahoj", 123);
 
         dvojiceRetezecACislo.setPrvni("pepa");
-        dvojiceRetezecACislo.setDruhy("josef");
+        dvojiceRetezecACislo.setDruhy(1111);
 
         Dvojice<String, String> dvojice = new Dvojice<>("a", "b");
 

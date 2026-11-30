@@ -4,13 +4,13 @@ import java.io.FileNotFoundException;
 
 public class Main {
     public static void upravKredity() throws FileNotFoundException {
-        UzivatelMultiton u = UzivatelMultiton.getInstance();
+        UzivatelMultiton u = UzivatelMultiton.getInstance("pepa");
         u.pocetKreditu += 100;
     }
 
 
     static void main() throws FileNotFoundException {
-        UzivatelMultiton u = UzivatelMultiton.getInstance();
+        UzivatelMultiton u = UzivatelMultiton.getInstance("jan");
 
         upravKredity();
 
